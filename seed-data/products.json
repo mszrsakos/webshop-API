@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Wireless Mouse",
+    "price": 7990,
+    "stock": 25,
+    "category": "Electronics",
+    "description": "Wireless computer mouse"
+  },
+  {
+    "name": "Mechanical Keyboard",
+    "price": 24990,
+    "stock": 12,
+    "category": "Electronics",
+    "description": "Mechanical keyboard with USB connection"
+  },
+  {
+    "name": "USB-C Charger",
+    "price": 5990,
+    "stock": 40,
+    "category": "Electronics",
+    "description": "Fast charger for USB-C devices"
+  },
+  {
+    "name": "Coffee Maker",
+    "price": 18990,
+    "stock": 8,
+    "category": "Kitchen",
+    "description": "Simple filter coffee maker"
+  },
+  {
+    "name": "Steel Water Bottle",
+    "price": 4990,
+    "stock": 30,
+    "category": "Kitchen",
+    "description": "Reusable stainless steel bottle"
+  },
+  {
+    "name": "Kitchen Knife",
+    "price": 6990,
+    "stock": 15,
+    "category": "Kitchen",
+    "description": "Stainless steel kitchen knife"
+  },
+  {
+    "name": "Yoga Mat",
+    "price": 8990,
+    "stock": 18,
+    "category": "Sports",
+    "description": "Non-slip exercise mat"
+  },
+  {
+    "name": "Running Shoes",
+    "price": 27990,
+    "stock": 6,
+    "category": "Sports",
+    "description": "Lightweight running shoes"
+  },
+  {
+    "name": "Dumbbell Set",
+    "price": 15990,
+    "stock": 10,
+    "category": "Sports",
+    "description": "Adjustable dumbbell set"
+  },
+  {
+    "name": "Garden Gloves",
+    "price": 2990,
+    "stock": 22,
+    "category": "Garden",
+    "description": "Protective gloves for gardening"
+  }
+]

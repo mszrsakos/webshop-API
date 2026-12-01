@@ -1,7 +1,14 @@
 {
   "name": "webshop-api",
   "version": "1.0.0",
-  "private": true,
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node --watch src/index.js",
+    "db:sync": "node src/scripts/sync.js",
+    "db:seed": "node src/scripts/seed.js"
+  },
   "dependencies": {
     "bcrypt": "^6.0.0",
     "dotenv": "^18.0.10",

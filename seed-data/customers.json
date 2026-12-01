@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Customer One",
+    "email": "customer1@example.com",
+    "phone": "+3611111111",
+    "city": "Budapest",
+    "address": "Example Street 1"
+  },
+  {
+    "name": "Customer Two",
+    "email": "customer2@example.com",
+    "phone": "+3622222222",
+    "city": "Debrecen",
+    "address": "Example Street 2"
+  },
+  {
+    "name": "Customer Three",
+    "email": "customer3@example.com",
+    "phone": "+3633333333",
+    "city": "Szeged",
+    "address": "Example Street 3"
+  },
+  {
+    "name": "Customer Four",
+    "email": "customer4@example.com",
+    "phone": "+3644444444",
+    "city": "Pecs",
+    "address": "Example Street 4"
+  },
+  {
+    "name": "Customer Five",
+    "email": "customer5@example.com",
+    "phone": "+3655555555",
+    "city": "Gyor",
+    "address": "Example Street 5"
+  },
+  {
+    "name": "Customer Six",
+    "email": "customer6@example.com",
+    "phone": "+3666666666",
+    "city": "Miskolc",
+    "address": "Example Street 6"
+  },
+  {
+    "name": "Customer Seven",
+    "email": "customer7@example.com",
+    "phone": "+3677777777",
+    "city": "Eger",
+    "address": "Example Street 7"
+  },
+  {
+    "name": "Customer Eight",
+    "email": "customer8@example.com",
+    "phone": "+3688888888",
+    "city": "Sopron",
+    "address": "Example Street 8"
+  }
+]
